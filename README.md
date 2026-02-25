@@ -38,22 +38,20 @@ Building iOS products and release automation systems with a practical engineerin
 
 ## Featured Repositories
 
-<p>
-  <a href="https://github.com/onegaop/xauto-private">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=onegaop&repo=xauto-private&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155&icon_color=0ea5e9" alt="xauto-private repo card" />
-  </a>
-  <a href="https://github.com/onegaop/Agmente">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=onegaop&repo=Agmente&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155&icon_color=14b8a6" alt="Agmente repo card" />
-  </a>
-</p>
+| Repository | Role | Notes |
+| --- | --- | --- |
+| [xauto-private](https://github.com/onegaop/xauto-private) | Main Project | iOS + admin + API delivery automation. |
+| [Agmente](https://github.com/onegaop/Agmente) | Exploration | iOS client for coding agents (fork). |
+| [QNRTC-iOS](https://github.com/onegaop/QNRTC-iOS) | Exploration | Real-time audio/video iOS SDK research (fork). |
 
 ## Contribution Snapshot
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=onegaop&show_icons=true&hide_title=true&rank_icon=github&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155&icon_color=0284c7" alt="GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onegaop&layout=compact&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=334155" alt="Top languages" height="160" />
-</p>
+| Metric | Value |
+| --- | --- |
+| Public repositories | 6 |
+| Followers | 5 |
+| Following | 16 |
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=onegaop&bg_color=ffffff&color=0f172a&line=0284c7&point=14b8a6&area=true&area_color=bae6fd&hide_border=true" alt="Contribution graph" />
-</p>
+- [View profile overview](https://github.com/onegaop)
+- [View repositories](https://github.com/onegaop?tab=repositories)
+- [View starred repositories](https://github.com/onegaop?tab=stars)
